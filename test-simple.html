@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Timer & Music</title>
+    <style>
+        body { 
+            font-family: Arial; 
+            padding: 50px; 
+            background: #1a1a2e;
+            color: white;
+        }
+        .counter { 
+            display: flex; 
+            gap: 20px; 
+            margin: 30px 0;
+        }
+        .unit { 
+            text-align: center; 
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .unit span { 
+            font-size: 3rem; 
+            display: block;
+            font-weight: bold;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            background: #ec4899;
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Timer Test</h1>
+    
+    <div class="counter">
+        <div class="unit">
+            <span id="days">0</span>
+            <label>Days</label>
+        </div>
+        <div class="unit">
+            <span id="hours">0</span>
+            <label>Hours</label>
+        </div>
+        <div class="unit">
+            <span id="minutes">0</span>
+            <label>Minutes</label>
+        </div>
+        <div class="unit">
+            <span id="seconds">0</span>
+            <label>Seconds</label>
+        </div>
+    </div>
+    
+    <button onclick="startMusic()">Play Music</button>
+    
+    <div id="musicContainer"></div>
+    
+    <script>
+        // Start date: March 9, 2026 at 7:30 PM
+        const startDate = new Date('2026-03-09T19:30:00');
+        
+        console.log('Start date:', startDate);
+        console.log('Current date:', new Date());
+        
+        function updateTimer() {
+            const now = new Date();
+            const diff = now - startDate;
+            
+            if (diff < 0) {
+                console.error('Start date is in the future!');
+                return;
+            }
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+            document.getElementById('minutes').textContent = minutes;
+            document.getElementById('seconds').textContent = seconds;
+            
+            console.log(`Timer: ${days}d ${hours}h ${minutes}m ${seconds}s`);
+        }
+        
+        // Start immediately
+        updateTimer();
+        setInterval(updateTimer, 1000);
+        
+        function startMusic() {
+            const container = document.getElementById('musicContainer');
+            container.innerHTML = `
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/yKNxeF4KMsY?autoplay=1&loop=1&playlist=yKNxeF4KMsY" 
+                    frameborder="0" 
+                    allow="autoplay; encrypted-media" 
+                    allowfullscreen>
+                </iframe>
+            `;
+            console.log('Music started');
+        }
+    </script>
+</body>
+</html>

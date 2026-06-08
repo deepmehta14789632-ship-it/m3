@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 3 Months Netruuu! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="webgl-canvas"></canvas>
+    <div class="grain-overlay"></div>
+    <div class="cursor-trail"></div>
+    
+    <!-- Initial Click Screen -->
+    <div id="startScreen" class="start-screen">
+        <div class="start-content">
+            <div class="unlock-heart-container">
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring delay-1"></div>
+                <div class="pulse-ring delay-2"></div>
+                <div class="unlock-heart">
+                    <svg viewBox="0 0 24 24" class="crystal-heart">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                </div>
+            </div>
+            <h1 class="glitch" data-text="Enter Our World">Enter Our World</h1>
+            <p class="subtitle">Click to unlock our 3 months story... ✨</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent" class="main-content hidden">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div id="hero-3d-container"></div>
+            <div class="floating-hearts"></div>
+            <div class="hero-content">
+                <div class="hero-badge">3 MONTHS TOGETHER</div>
+                <h1 class="main-title">
+                    <span class="word">Happy</span>
+                    <span class="word highlight">Anniversary</span>
+                </h1>
+                <h2 class="sub-title">
+                    <span class="gradient-text">Netruuu</span> 
+                    <span class="heart-icon">💖</span>
+                </h2>
+                <p class="from-text">From Your Deepuuu</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">90+</div>
+                        <div class="stat-label">Days</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Memories</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">Forever</div>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="scroll-arrow">↓</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Counter Section -->
+        <section class="counter-section">
+            <div class="counter-box">
+                <h3>We've been together for...</h3>
+                <div class="time-counter">
+                    <div class="time-unit">
+                        <span id="days">0</span>
+                        <label>Days</label>
+                    </div>
+                    <div class="time-unit">
+                        <span id="hours">0</span>
+                        <label>Hours</label>
+                    </div>
+                    <div class="time-unit">
+                        <span id="minutes">0</span>
+                        <label>Minutes</label>
+                    </div>
+                    <div class="time-unit">
+                        <span id="seconds">0</span>
+                        <label>Seconds</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ragebait Section 1 -->
+        <section class="ragebait-section">
+            <div class="ragebait-box" id="ragebait1">
+                <h3>Click here for a special surprise! 🎁</h3>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="gallery-section">
+            <h2 class="section-title">Our Beautiful Moments 📸</h2>
+            <div class="photo-gallery">
+                <div class="photo-card-3d" data-index="0">
+                    <div class="photo-card-inner">
+                        <div class="photo-card-front">
+                            <img src="WhatsApp Image 2026-06-08 at 22.50.20.jpeg" alt="Us">
+                        </div>
+                        <div class="photo-card-back">
+                            <div class="card-back-content">
+                                <h3>Memory #1</h3>
+                                <p>Every moment with you is special 💕</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card-3d" data-index="1">
+                    <div class="photo-card-inner">
+                        <div class="photo-card-front">
+                            <img src="WhatsApp Image 2026-06-08 at 22.50.21 (1).jpeg" alt="Us">
+                        </div>
+                        <div class="photo-card-back">
+                            <div class="card-back-content">
+                                <h3>Memory #2</h3>
+                                <p>You make me smile every day ❤️</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card-3d" data-index="2">
+                    <div class="photo-card-inner">
+                        <div class="photo-card-front">
+                            <img src="WhatsApp Image 2026-06-08 at 22.50.21.jpeg" alt="Us">
+                        </div>
+                        <div class="photo-card-back">
+                            <div class="card-back-content">
+                                <h3>Memory #3</h3>
+                                <p>Together forever ✨</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card-3d" data-index="3">
+                    <div class="photo-card-inner">
+                        <div class="photo-card-front">
+                            <img src="WhatsApp Image 2026-06-08 at 22.50.22.jpeg" alt="Us">
+                        </div>
+                        <div class="photo-card-back">
+                            <div class="card-back-content">
+                                <h3>Memory #4</h3>
+                                <p>My favorite person 💖</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ragebait Section 2 -->
+        <section class="message-section">
+            <div class="fake-button-container">
+                <button class="fake-button" id="fakeBtn">Click for the real message ❤️</button>
+            </div>
+        </section>
+
+        <!-- Love Notes -->
+        <section class="notes-section">
+            <h2 class="section-title">Why I Love You 💝</h2>
+            <div class="notes-container">
+                <div class="note-card-3d">
+                    <div class="note-card-inner">
+                        <div class="note-card-front">
+                            <div class="card-number">1</div>
+                            <p>Your smile lights up my darkest days</p>
+                        </div>
+                        <div class="note-card-back">
+                            <p>😊✨</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="note-card-3d">
+                    <div class="note-card-inner">
+                        <div class="note-card-front">
+                            <div class="card-number">2</div>
+                            <p>Every moment with you feels like magic</p>
+                        </div>
+                        <div class="note-card-back">
+                            <p>🪄💫</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="note-card-3d">
+                    <div class="note-card-inner">
+                        <div class="note-card-front">
+                            <div class="card-number">3</div>
+                            <p>You make me laugh like nobody else can</p>
+                        </div>
+                        <div class="note-card-back">
+                            <p>😂❤️</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="note-card-3d">
+                    <div class="note-card-inner">
+                        <div class="note-card-front">
+                            <div class="card-number">4</div>
+                            <p>Your kindness touches my heart every day</p>
+                        </div>
+                        <div class="note-card-back">
+                            <p>🤗💖</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="note-card-3d">
+                    <div class="note-card-inner">
+                        <div class="note-card-front">
+                            <div class="card-number">5</div>
+                            <p>With you, I've found my home</p>
+                        </div>
+                        <div class="note-card-back">
+                            <p>🏠💕</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="note-card-3d">
+                    <div class="note-card-inner">
+                        <div class="note-card-front">
+                            <div class="card-number">6</div>
+                            <p>Here's to forever with you 💕</p>
+                        </div>
+                        <div class="note-card-back">
+                            <p>♾️💖</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Message -->
+        <section class="final-section">
+            <div class="final-message">
+                <h2>Netruuu,</h2>
+                <p>These 3 months have been the best of my life. You've brought so much joy, laughter, and love into my world. I can't wait to create many more memories with you.</p>
+                <p class="signature">Forever yours,<br>Deepuuu ❤️</p>
+            </div>
+        </section>
+
+        <!-- Hidden Photo Modal -->
+        <div id="photoModal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="modalImg">
+        </div>
+    </div>
+
+    <!-- Premium Music Widget -->
+    <div id="musicWidget" class="music-widget">
+        <div class="eq-container">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="music-info">
+            <span class="music-title">Anniversary Melodies</span>
+            <span class="music-status">Playing...</span>
+        </div>
+        <button id="musicToggleBtn" class="music-toggle-btn" aria-label="Toggle music">
+            <svg viewBox="0 0 24 24" class="play-icon hidden"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+            <svg viewBox="0 0 24 24" class="pause-icon"><path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+    </div>
+
+    <!-- Background Music player (hidden) -->
+    <div id="audioPlayerContainer" style="position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;z-index:-1;"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="threejs-hero.js"></script>
+    <script src="threejs-scene.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
